@@ -1,29 +1,55 @@
-# João Victor Rikio Enomoto
+<a href="https://enoguarana.github.io"><img src="assets/header.svg" alt="João Enomoto — Software Engineer, Applied AI and Data" width="100%"></a>
 
-Software Engineering student in Brasília-DF focused on **AI Engineering, RAG systems, ML pipelines and data-driven applications.**
+<p align="center">
+  <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-63e6be?style=for-the-badge&logo=githubpages&logoColor=07110d" alt="Interactive portfolio"></a>
+  <a href="https://linkedin.com/in/joaoenomoto"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-151d2a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+</p>
 
-I build applied AI projects with Python, retrieval-augmented generation, automation and web interfaces. My current focus is turning prototypes into reproducible, documented and deployable systems.
+Software Engineering student in Brasília-DF focused on **AI Engineering, RAG systems, ML pipelines and data-driven applications**. I like turning prototypes into reproducible, documented and deployable systems, and I prefer measured results over claims.
+
+### ▶ Try it in the browser
+
+My [interactive portfolio](https://enoguarana.github.io) runs real code, not screenshots:
+
+- 🕹️ **[Play Wumpus World](https://enoguarana.github.io/#wumpus)** against a propositional-logic agent that shows every inference (the environment from my research).
+- 🔎 **[Ask my portfolio](https://enoguarana.github.io/#ask)** — a TF-IDF retrieval engine running client-side, with the ranking visible.
+- 🗂️ **[Explore all projects](https://enoguarana.github.io/#projects)** with filters, search and a command palette (`Ctrl+K`).
 
 ## 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Corporate wellness platform** *(private, client project)* | Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant, CI/CD to Azure. Core contributor | Go, PostgreSQL, Docker, Azure Container Apps |
-| [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project: 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
-| [**Hermes Benchmark (CIIA-DF)**](https://github.com/CIIA-DF/benchmark-ciia-hermes) | Team project building and comparing two autonomous agents that query administrative documents exported from SEI in a controlled test environment, with CI/CD and a documented evaluation setup | Python, agents, Docker, GitHub Actions |
 | [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | Scientific-initiation project comparing a RAG agent (LLM + FAISS) with a propositional-logic agent in the Wumpus World | Python, FAISS, Flask |
-| [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
+| [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project: 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
 | [**SQL → Python Modernization Pipeline**](https://github.com/enoGuarana/pipeline-hibrido-modernizacao-sql-python) | Auditable pipeline that analyzes PL/pgSQL routines, generates Python with an LLM and validates it without claiming unproven equivalence | Python, PostgreSQL, LLM |
+| [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
+| [**Hermes Benchmark (CIIA-DF)**](https://github.com/CIIA-DF/benchmark-ciia-hermes) | Team project building and comparing two autonomous agents that query administrative documents exported from SEI in a controlled test environment, with CI/CD and a documented evaluation setup | Python, agents, Docker, GitHub Actions |
+| **Corporate wellness platform** *(private, client project)* | Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant, CI/CD to Azure. Core contributor | Go, PostgreSQL, Docker, Azure Container Apps |
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Project | What it is | Stack |
+|---|---|---|
 | [**Build Your Own RAG**](https://github.com/enoGuarana/build-your-own-rag-webinar) | Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed | Python, Jupyter |
 | [**CanineVision AI**](https://github.com/enoGuarana/CanineVision-AI) | Decision-support tool assessing service-dog aptitude from training videos | 3D CNN, Pose Estimation |
 | [**CargoTrack VC**](https://github.com/enoGuarana/cargoTrackVC) | Logistics MVP issuing verifiable digital delivery receipts, with REST API, Docker and tests | Python, Docker |
 
-## 🤝 Team collaborations
+</details>
+
+<details>
+<summary><b>Team collaborations</b></summary>
+<br>
+
 Contributions to team projects, mostly within CIIA-DF / NIA-UnDF initiatives:
 - [**Taiga Dashboard API**](https://github.com/Matheus2henrique/Dashboard-por-API-das-APM) — backend that aggregates tasks from Taiga and Plane into a unified model, with sprint burndown and metrics for a project-management dashboard. *TypeScript.*
 - [**CIIA/DF Discord Bot**](https://github.com/gus-ant/disc_bots) — bot for scholarship-holder productivity tracking (daily standups, weekly goals) and content management. *JavaScript.*
 - [**LUPA Digital**](https://github.com/Jasmineggril/lupadigital) — NIASci research artifact using generative AI to simplify scientific and administrative documents. *JavaScript.*
 - [**CHEW!! Pet Shop**](https://github.com/luigi0306/proj-aplic-johni-s-pet) — e-commerce and services site for a pet shop (React + Express/TypeScript + PostgreSQL), built for an applied-project course. *JavaScript/TypeScript.*
+
+</details>
 
 ## 🌍 Volunteer projects for international NGOs
 - 🌊 [**MerTerre Impact Dashboard**](https://github.com/enoGuarana/MerTerre-Impact-Dashboard) — interactive map and charts of marine debris in Marseille ([live demo](https://merterre-impact-dashboard.streamlit.app/)). *Python, Folium, Plotly, Streamlit.*
@@ -35,20 +61,11 @@ Contributions to team projects, mostly within CIIA-DF / NIA-UnDF initiatives:
 - *Build Your Own RAG* — webinar
 - RAG mini-course — USP
 
-## 🛠️ Technologies and tools
+## 🛠️ Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![SQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+**AI / ML** &nbsp; RAG · LLMs · FAISS · pgvector · scikit-learn · CNNs · PCA/SVD<br>
+**Backend** &nbsp; Python · FastAPI · Flask · Go · Java · TypeScript · PostgreSQL<br>
+**Data** &nbsp; Pandas · Streamlit · Plotly · Jupyter · ETL<br>
+**Infra** &nbsp; Docker · GitHub Actions · Linux
 
-**Also working with:** RAG · LLMs · FAISS · vector search · PCA/SVD · CNNs
-
-## 📫 Let's connect
-🌐 [Portfolio](https://enoguarana.github.io) · [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/joaoenomoto)
+<p align="center"><sub>Want to talk about applied AI or collaborate? <a href="https://linkedin.com/in/joaoenomoto">Reach me on LinkedIn</a></sub></p>
