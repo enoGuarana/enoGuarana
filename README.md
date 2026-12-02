@@ -1,12 +1,16 @@
-<a href="https://enoguarana.github.io"><img src="assets/header.svg" alt="João Enomoto — Software Engineer, Applied AI and Data" width="100%"></a>
+<a href="https://enoguarana.github.io"><img src="assets/header.svg" alt="João Enomoto — AI Engineer, Data Scientist, Forward Deployed Engineer" width="100%"></a>
 
 <p align="center">
-  <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-e2431e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive portfolio"></a>
+  <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-1d63d8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive portfolio"></a>
   <a href="https://linkedin.com/in/joaoenomoto"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-16150f?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-0a2f6b?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
 </p>
 
-Software Engineering student in Brasília-DF focused on **AI Engineering, RAG systems, ML pipelines and data-driven applications**. I like turning prototypes into reproducible, documented and deployable systems, and I prefer measured results over claims.
+**AI Engineer · Data Scientist · Forward Deployed Engineer** based in Brasília, Brazil. I build AI and data systems and take them from prototype to production, alongside the people who will use them: technical in execution, clear in communication and comfortable leading teams.
+
+> *Non attendere il destino. Costruiscilo.* — Don't wait for destiny. Build it.
+
+Currently Software Engineer at Mirante Tecnologia. Previously AI Developer at CIIA, Data Science Intern at the Ministry of Transport, Summer Research Intern at INESC-ID (Lisbon) and Vice President of the UnDTECH junior enterprise.
 
 ### ▶ Try it in the browser
 
@@ -15,6 +19,7 @@ My [interactive portfolio](https://enoguarana.github.io) runs real code, not scr
 - 🕹️ **[Play Wumpus World](https://enoguarana.github.io/#wumpus)** against a propositional-logic agent that shows every inference (the environment from my research).
 - 🔎 **[Ask my portfolio](https://enoguarana.github.io/#ask)** — a TF-IDF retrieval engine running client-side, with the ranking visible.
 - 🗂️ **[Explore all projects](https://enoguarana.github.io/#projects)** with filters, search and a command palette (`Ctrl+K`).
+- 🧭 **[Interactive career timeline](https://enoguarana.github.io/#about)** showing roles that ran in parallel.
 
 ## 🚀 Featured projects
 
