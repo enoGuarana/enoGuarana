@@ -9,15 +9,21 @@ I build applied AI projects with Python, retrieval-augmented generation, automat
 | Project | What it is | Stack |
 |---|---|---|
 | **Corporate wellness platform** *(private, client project)* | Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant, CI/CD to Azure. Core contributor | Go, PostgreSQL, Docker, Azure Container Apps |
-| [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project evolving the prototype below into a 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
+| [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project: 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
 | [**Hermes Benchmark (CIIA-DF)**](https://github.com/CIIA-DF/benchmark-ciia-hermes) | Team project building and comparing two autonomous agents that query administrative documents exported from SEI in a controlled test environment, with CI/CD and a documented evaluation setup | Python, agents, Docker, GitHub Actions |
 | [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | Scientific-initiation project comparing a RAG agent (LLM + FAISS) with a propositional-logic agent in the Wumpus World | Python, FAISS, Flask |
-| [**MLKD Research Platform**](https://github.com/enoGuarana/mlkd-research-platform-prototype) | Prototype of an AI-enhanced web platform for a Machine Learning and Knowledge Discovery research group at INESC-ID: admin CMS, DOI-based publication ingestion via OpenAlex, searchable publication portal; roadmap with pgvector and RAG | Next.js, Prisma, OpenAlex API |
 | [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
 | [**SQL → Python Modernization Pipeline**](https://github.com/enoGuarana/pipeline-hibrido-modernizacao-sql-python) | Auditable pipeline that analyzes PL/pgSQL routines, generates Python with an LLM and validates it without claiming unproven equivalence | Python, PostgreSQL, LLM |
 | [**Build Your Own RAG**](https://github.com/enoGuarana/build-your-own-rag-webinar) | Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed | Python, Jupyter |
 | [**CanineVision AI**](https://github.com/enoGuarana/CanineVision-AI) | Decision-support tool assessing service-dog aptitude from training videos | 3D CNN, Pose Estimation |
 | [**CargoTrack VC**](https://github.com/enoGuarana/cargoTrackVC) | Logistics MVP issuing verifiable digital delivery receipts, with REST API, Docker and tests | Python, Docker |
+
+## 🤝 Team collaborations
+Contributions to team projects, mostly within CIIA-DF / NIA-UnDF initiatives:
+- [**Taiga Dashboard API**](https://github.com/Matheus2henrique/Dashboard-por-API-das-APM) — backend that aggregates tasks from Taiga and Plane into a unified model, with sprint burndown and metrics for a project-management dashboard. *TypeScript.*
+- [**CIIA/DF Discord Bot**](https://github.com/gus-ant/disc_bots) — bot for scholarship-holder productivity tracking (daily standups, weekly goals) and content management. *JavaScript.*
+- [**LUPA Digital**](https://github.com/Jasmineggril/lupadigital) — NIASci research artifact using generative AI to simplify scientific and administrative documents. *JavaScript.*
+- [**CHEW!! Pet Shop**](https://github.com/luigi0306/proj-aplic-johni-s-pet) — e-commerce and services site for a pet shop (React + Express/TypeScript + PostgreSQL), built for an applied-project course. *JavaScript/TypeScript.*
 
 ## 🌍 Volunteer projects for international NGOs
 - 🌊 [**MerTerre Impact Dashboard**](https://github.com/enoGuarana/MerTerre-Impact-Dashboard) — interactive map and charts of marine debris in Marseille ([live demo](https://merterre-impact-dashboard.streamlit.app/)). *Python, Folium, Plotly, Streamlit.*
