@@ -9,6 +9,7 @@ I build applied AI projects with Python, retrieval-augmented generation, automat
 | Project | What it is | Stack |
 |---|---|---|
 | [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | Scientific-initiation project comparing a RAG agent (LLM + FAISS) with a propositional-logic agent in the Wumpus World | Python, FAISS, Flask |
+| [**MLKD Research Platform**](https://github.com/enoGuarana/mlkd-research-platform-prototype) | Prototype of an AI-enhanced web platform for a Machine Learning and Knowledge Discovery research group at INESC-ID: admin CMS, DOI-based publication ingestion via OpenAlex, searchable publication portal; roadmap with pgvector and RAG | Next.js, Prisma, OpenAlex API |
 | [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
 | [**SQL → Python Modernization Pipeline**](https://github.com/enoGuarana/pipeline-hibrido-modernizacao-sql-python) | Auditable pipeline that analyzes PL/pgSQL routines, generates Python with an LLM and validates it without claiming unproven equivalence | Python, PostgreSQL, LLM |
 | [**Build Your Own RAG**](https://github.com/enoGuarana/build-your-own-rag-webinar) | Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed | Python, Jupyter |
