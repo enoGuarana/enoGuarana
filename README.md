@@ -34,7 +34,7 @@ My [interactive portfolio](https://enoguarana.github.io) runs real code, not scr
 | Project | What it is | Stack |
 |---|---|---|
 | [**Build Your Own RAG**](https://github.com/enoGuarana/build-your-own-rag-webinar) | Lightweight RAG notebook (TF-IDF + cosine similarity) built for a webinar, no API key needed | Python, Jupyter |
-| [**CanineVision AI**](https://github.com/enoGuarana/CanineVision-AI) | Decision-support tool assessing service-dog aptitude from training videos | 3D CNN, Pose Estimation |
+| [**CanineVision AI**](https://github.com/enoGuarana/CanineVision-AI) | Project proposal: decision support for assessing service-dog aptitude from training videos. Problem, architecture and roadmap documented; model not trained yet | Python, OpenCV |
 | [**CargoTrack VC**](https://github.com/enoGuarana/cargoTrackVC) | Logistics MVP issuing verifiable digital delivery receipts, with REST API, Docker and tests | Python, Docker |
 
 </details>
