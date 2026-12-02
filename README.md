@@ -8,6 +8,9 @@ I build applied AI projects with Python, retrieval-augmented generation, automat
 
 | Project | What it is | Stack |
 |---|---|---|
+| **Corporate wellness platform** *(private, client project)* | Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant, CI/CD to Azure. Core contributor | Go, PostgreSQL, Docker, Azure Container Apps |
+| [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project evolving the prototype below into a 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
+| [**Hermes Benchmark (CIIA-DF)**](https://github.com/CIIA-DF/benchmark-ciia-hermes) | Team project building and comparing two autonomous agents that query administrative documents exported from SEI in a controlled test environment, with CI/CD and a documented evaluation setup | Python, agents, Docker, GitHub Actions |
 | [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | Scientific-initiation project comparing a RAG agent (LLM + FAISS) with a propositional-logic agent in the Wumpus World | Python, FAISS, Flask |
 | [**MLKD Research Platform**](https://github.com/enoGuarana/mlkd-research-platform-prototype) | Prototype of an AI-enhanced web platform for a Machine Learning and Knowledge Discovery research group at INESC-ID: admin CMS, DOI-based publication ingestion via OpenAlex, searchable publication portal; roadmap with pgvector and RAG | Next.js, Prisma, OpenAlex API |
 | [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
