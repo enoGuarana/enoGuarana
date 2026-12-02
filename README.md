@@ -66,9 +66,11 @@ Contributions to team projects, mostly within CIIA-DF / NIA-UnDF initiatives:
 </details>
 
 ## 🌍 Volunteer projects for international NGOs
-- 🌊 [**MerTerre Impact Dashboard**](https://github.com/enoGuarana/MerTerre-Impact-Dashboard) — prototype map and charts of marine-debris spots in Marseille ([live demo](https://merterre-impact-dashboard.streamlit.app/)). *Python, Folium, Plotly, Streamlit.*
-- 🍎 [**Espigoladors Barcelona**](https://github.com/enoGuarana/Espigoladors_Barcelona) — prototype app to record food-rescue collections and track impact. *Python, Pandas, Streamlit.*
-- 🎨 **Imagina_ai** — Generative AI to interpret and enhance drawings by children supported by Save the Children and Fundación Barça (private repository, as it involves minors' data).
+- 🌊 [**MerTerre**](https://github.com/enoGuarana/MerTerre-Impact-Dashboard) — plan cleanups, map locations and track kilograms removed.
+- 🍎 [**Espigoladors**](https://github.com/enoGuarana/Espigoladors_Barcelona) — track rescued food, deliveries and the balance to check.
+- 🎨 [**Imagina · Creative workshops**](https://github.com/enoGuarana/Imagina_ai) — organize workshops, compare drawings and results, and track completed activities. Automatic AI generation is not yet integrated.
+
+All three include local storage, calculated metrics and screen previews. Demo figures are illustrative, not official NGO impact data. *Python · Streamlit · SQLite.*
 
 ## 🎤 Talks and teaching
 - *Epidemiological Time Series Forecasting in Practice* — III Jornada de Ciência de Dados e IA, UnB
