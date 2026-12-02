@@ -1,9 +1,9 @@
 <a href="https://enoguarana.github.io"><img src="assets/header.svg" alt="João Enomoto — Software Engineer, Applied AI and Data" width="100%"></a>
 
 <p align="center">
-  <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-63e6be?style=for-the-badge&logo=githubpages&logoColor=07110d" alt="Interactive portfolio"></a>
+  <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-e2431e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive portfolio"></a>
   <a href="https://linkedin.com/in/joaoenomoto"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-151d2a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-16150f?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
 </p>
 
 Software Engineering student in Brasília-DF focused on **AI Engineering, RAG systems, ML pipelines and data-driven applications**. I like turning prototypes into reproducible, documented and deployable systems, and I prefer measured results over claims.
