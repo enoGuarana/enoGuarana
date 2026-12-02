@@ -6,11 +6,20 @@
   <a href="https://enoguarana.github.io/cv.html"><img src="https://img.shields.io/badge/CV-0a2f6b?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
 </p>
 
-**AI Engineer · Data Scientist · Forward Deployed Engineer** based in Brasília, Brazil. I build AI and data systems and take them from prototype to production, alongside the people who will use them: technical in execution, clear in communication and comfortable leading teams.
+**AI Engineer · Data Scientist · Forward Deployed Engineer** · Brasília, Brazil · 🇮🇹 Italian citizen (EU work authorization)
 
-> *Non attendere il destino. Costruiscilo.* — Don't wait for destiny. Build it.
+I build AI and data systems for public-sector and research teams, and stay close to the people who will use them.
+
+- 🔎 **RAG and semantic search** over sensitive documents, with local inference and auditable retrieval
+- 🤖 **Agent benchmarks:** leading the LangGraph and infrastructure track of Hermes (CIIA-DF), comparing 2 orchestrators on public administrative processes
+- 🌍 **Work across 4 countries:** Brazil, Portugal, Spain and France, from government to research labs and NGOs
+- 🧭 **Technical, communicative and comfortable leading teams**
+
+> *Non attendere il destino. Costruiscilo.*
 
 Currently Software Engineer at Mirante Tecnologia. Previously AI Developer at CIIA, Data Science Intern at the Ministry of Transport, Summer Research Intern at INESC-ID (Lisbon) and Vice President of the UnDTECH junior enterprise.
+
+📫 contato.joaoenomoto@gmail.com · 🌐 [enoguarana.github.io](https://enoguarana.github.io)
 
 ### ▶ Try it in the browser
 
