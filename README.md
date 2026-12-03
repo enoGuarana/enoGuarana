@@ -19,15 +19,6 @@ Currently Software Engineer at Mirante Tecnologia. Previously AI Developer at CI
 
 📫 contato.joaoenomoto@gmail.com · 🌐 [enoguarana.github.io](https://enoguarana.github.io)
 
-### 🐍 Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enoGuarana/enoGuarana/output/github-snake-dark.svg">
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/enoGuarana/enoGuarana/output/github-snake.svg">
-  </picture>
-</p>
-
 ### ▶ Try it in the browser
 
 My [interactive portfolio](https://enoguarana.github.io) runs real code, not screenshots:
