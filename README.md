@@ -15,8 +15,6 @@ I build AI and data systems for public-sector and research teams, and stay close
 - 🌍 **Work across 4 countries:** Brazil, Portugal, Spain and France, from government to research labs and NGOs
 - 🧭 **Technical, communicative and comfortable leading teams**
 
-> *Non attendere il destino. Costruiscilo.*
-
 Currently Software Engineer at Mirante Tecnologia. Previously AI Developer at CIIA, Data Science Intern at the Ministry of Transport, Summer Research Intern at INESC-ID (Lisbon) and Vice President of the UnDTECH junior enterprise.
 
 📫 contato.joaoenomoto@gmail.com · 🌐 [enoguarana.github.io](https://enoguarana.github.io)
