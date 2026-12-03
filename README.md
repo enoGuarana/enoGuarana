@@ -1,7 +1,5 @@
 <a href="https://enoguarana.github.io"><img src="assets/header.svg" alt="João Enomoto — AI Engineer, Data Scientist, Forward Deployed Engineer" width="100%"></a>
 
-<p align="center"><img src="assets/roles.svg" alt="AI Engineer, Data Scientist, Forward Deployed Engineer" width="520"></p>
-
 <p align="center">
   <a href="https://enoguarana.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-1d63d8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Interactive portfolio"></a>
   <a href="https://linkedin.com/in/joaoenomoto"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -25,23 +23,10 @@ Currently Software Engineer at Mirante Tecnologia. Previously AI Developer at CI
 
 My [interactive portfolio](https://enoguarana.github.io) runs real code, not screenshots:
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://enoguarana.github.io/#wumpus"><img src="assets/demo-wumpus.svg" alt="Wumpus World: a logic agent exploring a grid and logging each inference"></a></td>
-    <td width="50%"><a href="https://enoguarana.github.io/#ask"><img src="assets/demo-ask.svg" alt="Ask my portfolio: a question is typed and projects are ranked"></a></td>
-  </tr>
-</table>
-
+- 🕹️ **[Play Wumpus World](https://enoguarana.github.io/#wumpus)** against a propositional-logic agent that shows every inference (the environment from my research).
+- 🔎 **[Ask my portfolio](https://enoguarana.github.io/#ask)** — a TF-IDF retrieval engine running client-side, with the ranking visible.
 - 🗂️ **[Explore all projects](https://enoguarana.github.io/#projects)** with filters, search and a command palette (`Ctrl+K`).
 - 🧭 **[Interactive career timeline](https://enoguarana.github.io/#about)** showing roles that ran in parallel.
-
-### 🧰 Stack
-
-<img src="assets/stack.svg" alt="Python, FastAPI, Next.js, PostgreSQL, pgvector, FAISS, LangGraph, scikit-learn, PyTorch, Docker" width="100%">
-
-### 📊 GitHub, live
-
-<img src="assets/stats.svg" alt="Repository and language statistics, refreshed daily" width="100%">
 
 ## 🚀 Featured projects
 
