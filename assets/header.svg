@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" role="img" aria-label="João Enomoto — AI Engineer, Data Scientist, Forward Deployed Engineer. Motto: Non attendere il destino. Costruiscilo.">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06183a"/><stop offset="1" stop-color="#0a2f6b"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5b9bf5" stroke-opacity=".12"/></pattern></defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5b9bf5" stroke-opacity=".12"/></pattern><clipPath id="ty"><rect x="56" y="200" width="0" height="46"><animate attributeName="width" from="0" to="640" dur="2.4s" begin="0.4s" fill="freeze" calcMode="discrete" values="0;40;80;120;160;200;240;280;320;360;400;440;480;520;560;600;640" keyTimes="0;.0625;.125;.1875;.25;.3125;.375;.4375;.5;.5625;.625;.6875;.75;.8125;.875;.9375;1"/></rect></clipPath><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fbcff" stop-opacity="0"/><stop offset=".5" stop-color="#8fbcff" stop-opacity=".18"/><stop offset="1" stop-color="#8fbcff" stop-opacity="0"/></linearGradient></defs>
 <style>
 text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
 .k{font-family:Consolas,Menlo,monospace;font-size:15px;letter-spacing:2px;fill:#7fa8e8}
@@ -15,6 +15,7 @@ text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
 <text class="k" x="60" y="62">AI ENGINEER · DATA SCIENTIST · FORWARD DEPLOYED ENGINEER</text>
 <text class="n" x="56" y="138">João Enomoto</text>
 <text class="k" x="60" y="190">// lema</text>
-<text class="m" x="60" y="230">Non attendere il destino. <tspan class="h">Costruiscilo.</tspan></text>
-<rect class="c" x="548" y="207" width="4" height="28"/>
+<text class="m" x="60" y="230" clip-path="url(#ty)">Non attendere il destino. <tspan class="h">Costruiscilo.</tspan></text>
+<rect class="c" y="207" width="4" height="28"><animate attributeName="x" values="60;548" keyTimes="0;1" dur="2.4s" begin="0.4s" fill="freeze"/></rect>
+<rect y="0" width="220" height="280" fill="url(#sw)"><animate attributeName="x" values="-240;1200" dur="7s" begin="3s" repeatCount="indefinite"/></rect>
 </svg>
