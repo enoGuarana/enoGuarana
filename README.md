@@ -32,12 +32,12 @@ My [interactive portfolio](https://enoguarana.github.io) runs real code, not scr
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | Scientific-initiation project comparing a RAG agent (LLM + FAISS) with a propositional-logic agent in the Wumpus World | Python, FAISS, Flask |
+| [**Wumpus RAG Agent**](https://github.com/enoGuarana/wumpus-rag-agent) | [Explore 2,000 paired episodes](https://enoguarana.github.io/wumpus-rag-agent/): logic agent found gold in 33.8% of 4×4 worlds vs 13.6% for the reactive baseline. Real-LLM RAG results remain unmeasured | Python, Flask, reproducible simulation |
 | [**MLKD AI Portal**](https://github.com/eternaki/ai-portal-inesc) | Team project: 3-service platform for INESC-ID: Next.js + Payload CMS, FastAPI AI service (OpenAlex ingest, summaries, hybrid search, admin RAG) and Postgres + pgvector | Next.js, FastAPI, pgvector, LLM |
 | [**SQL → Python Modernization Pipeline**](https://github.com/enoGuarana/pipeline-hibrido-modernizacao-sql-python) | Auditable pipeline that analyzes PL/pgSQL routines, generates Python with an LLM and validates it without claiming unproven equivalence | Python, PostgreSQL, LLM |
-| [**Pikachu: Linear Algebra vs CNN**](https://github.com/enoGuarana/pikachu-algebra-linear) | How far can PCA/SVD go on image recognition? Reproducible benchmark: PCA + SVM reaches ~81%, a small CNN ~91% | Python, scikit-learn, CNN, Streamlit |
+| [**MerTerre · Cleanup operations**](https://github.com/enoGuarana/MerTerre-Impact-Dashboard) | Prototype separating planned cleanups from measured waste removal, with a map, corrected records and clear demo-data labels | Python, Streamlit, SQLite |
 | [**Hermes Benchmark (CIIA-DF)**](https://github.com/CIIA-DF/benchmark-ciia-hermes) | Team project building and comparing two autonomous agents that query administrative documents exported from SEI in a controlled test environment, with CI/CD and a documented evaluation setup | Python, agents, Docker, GitHub Actions |
-| **Corporate wellness platform** *(private, client project)* | Web platform for workplace wellness and preventive care with role-based areas (employee, HR, occupational health), WhatsApp integration, optional LLM assistant, CI/CD to Azure. Core contributor | Go, PostgreSQL, Docker, Azure Container Apps |
+| [**Imagina · Creative workshops**](https://github.com/enoGuarana/Imagina_ai) | Local prototype tracking anonymous workshop activities, artwork pairs and returns. Demo metrics are fictional; AI generation is not integrated | Python, Streamlit, SQLite |
 
 <details>
 <summary><b>More projects</b></summary>
